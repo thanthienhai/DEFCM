@@ -1,0 +1,24 @@
+{
+  "Country": {
+    "silhouette": 0.5255544185638428,
+    "calinski_harabasz": 214.5226126544565,
+    "davies_bouldin": 0.6538238138002582,
+    "xbi": 0.10518681856436457,
+    "fhv": 0.0336884369144103,
+    "pci": 0.8950466513633728,
+    "n_clusters": 3,
+    "n_samples": 167,
+    "n_features": 9
+  },
+  "Abalone": {
+    "silhouette": 0.6127542853355408,
+    "calinski_harabasz": 18526.869164327465,
+    "davies_bouldin": 0.5573580300665338,
+    "xbi": 0.11153658920518317,
+    "fhv": 0.007867678955295034,
+    "pci": 0.9287598133087158,
+    "n_clusters": 3,
+    "n_samples": 4177,
+    "n_features": 8
+  }
+}
